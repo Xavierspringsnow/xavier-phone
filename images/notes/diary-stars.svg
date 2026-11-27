@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2a48"/>
+      <stop offset=".55" stop-color="#4b3b62"/>
+      <stop offset="1" stop-color="#8a6a6a"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="40%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#fff8dc"/>
+      <stop offset="1" stop-color="#f0d99a"/>
+    </radialGradient>
+    <filter id="mglow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="720" height="360" fill="url(#sky)"/>
+  <!-- stars -->
+  <g fill="#fff3cf">
+    <circle cx="80" cy="60" r="2"/><circle cx="140" cy="110" r="1.5"/><circle cx="210" cy="54" r="2.3"/>
+    <circle cx="270" cy="120" r="1.6"/><circle cx="330" cy="70" r="2"/><circle cx="400" cy="40" r="1.4"/>
+    <circle cx="470" cy="96" r="2.2"/><circle cx="540" cy="52" r="1.8"/><circle cx="610" cy="112" r="2"/>
+    <circle cx="680" cy="64" r="1.5"/><circle cx="60" cy="160" r="1.6"/><circle cx="180" cy="180" r="1.4"/>
+    <circle cx="500" cy="170" r="1.6"/><circle cx="640" cy="180" r="2"/><circle cx="380" cy="150" r="1.3"/>
+  </g>
+  <g fill="#fff3cf" font-size="16">
+    <text x="120" y="46">✦</text><text x="446" y="150">✦</text><text x="588" y="40">✧</text>
+  </g>
+  <!-- moon -->
+  <circle cx="540" cy="110" r="60" fill="#fff4cf" opacity=".35" filter="url(#mglow)"/>
+  <circle cx="540" cy="110" r="42" fill="url(#moon)"/>
+  <circle cx="524" cy="98" r="7" fill="#e6cb8c" opacity=".6"/>
+  <circle cx="552" cy="122" r="10" fill="#e6cb8c" opacity=".5"/>
+  <circle cx="556" cy="92" r="4" fill="#e6cb8c" opacity=".6"/>
+  <!-- hills -->
+  <path d="M0 300 Q160 250 320 292 Q470 330 720 276 L720 360 L0 360Z" fill="#2c2438" opacity=".9"/>
+  <path d="M0 330 Q220 296 420 328 Q560 350 720 320 L720 360 L0 360Z" fill="#211b2c"/>
+  <!-- silhouette two figures -->
+  <g fill="#17131f">
+    <circle cx="330" cy="286" r="12"/>
+    <path d="M318 300 q12 -8 24 0 l8 40 h-40Z"/>
+    <circle cx="366" cy="288" r="11"/>
+    <path d="M355 302 q11 -7 22 0 l7 38 h-36Z"/>
+  </g>
+  <text x="40" y="60" font-size="24" font-family="Georgia,serif" fill="#f6e8c4" font-style="italic"> nights with you</text>
+  <text x="42" y="90" font-size="14" font-family="Georgia,serif" fill="#e6d3ad">— 今晚的月色很好</text>
+</svg>

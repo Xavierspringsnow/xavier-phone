@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e3c6"/>
+      <stop offset="1" stop-color="#e8c99b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#fff6e0" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff6e0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="meat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e07a3e"/>
+      <stop offset=".5" stop-color="#c4561e"/>
+      <stop offset="1" stop-color="#9c3d12"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#5b3a12" flood-opacity=".32"/>
+    </filter>
+  </defs>
+  <rect width="720" height="360" fill="url(#bg)"/>
+  <rect width="720" height="360" fill="url(#glow)"/>
+  <path d="M0 292 Q360 272 720 292 L720 360 L0 360 Z" fill="#c9a06a" opacity=".5"/>
+  <!-- plate -->
+  <ellipse cx="360" cy="264" rx="206" ry="54" fill="#f7efe0" filter="url(#shadow)"/>
+  <ellipse cx="360" cy="258" rx="206" ry="52" fill="#fffaf0"/>
+  <ellipse cx="360" cy="258" rx="168" ry="40" fill="none" stroke="#e7d7b8" stroke-width="2"/>
+  <!-- pork strips -->
+  <g filter="url(#shadow)">
+    <g transform="rotate(-16 300 236)"><rect x="238" y="214" width="118" height="34" rx="15" fill="url(#meat)"/><rect x="246" y="220" width="102" height="9" rx="4" fill="#f0a268" opacity=".7"/></g>
+    <g transform="rotate(9 360 230)"><rect x="300" y="208" width="124" height="36" rx="16" fill="url(#meat)"/><rect x="308" y="214" width="108" height="9" rx="4" fill="#f0a268" opacity=".7"/></g>
+    <g transform="rotate(-6 440 240)"><rect x="382" y="222" width="118" height="34" rx="15" fill="url(#meat)"/><rect x="390" y="228" width="102" height="9" rx="4" fill="#f0a268" opacity=".7"/></g>
+    <g transform="rotate(14 350 258)"><rect x="292" y="246" width="120" height="32" rx="15" fill="url(#meat)"/><rect x="300" y="252" width="104" height="8" rx="4" fill="#f0a268" opacity=".7"/></g>
+  </g>
+  <!-- sesame -->
+  <g fill="#fff3d2">
+    <circle cx="270" cy="230" r="3"/><circle cx="330" cy="224" r="2.5"/><circle cx="400" cy="238" r="3"/>
+    <circle cx="450" cy="232" r="2.5"/><circle cx="356" cy="262" r="3"/><circle cx="420" cy="258" r="2.5"/>
+  </g>
+  <!-- steam -->
+  <g stroke="#fff8e8" stroke-width="4" fill="none" opacity=".5" stroke-linecap="round">
+    <path d="M310 196 q-12 -22 6 -40 q16 -16 2 -36"/>
+    <path d="M390 192 q-12 -22 6 -40 q16 -16 2 -36"/>
+  </g>
+  <!-- sauce bowl -->
+  <g transform="translate(588 210)">
+    <ellipse cx="30" cy="60" rx="52" ry="16" fill="#c8a877" opacity=".5"/>
+    <path d="M0 20 q30 -14 60 0 l-6 34 q-24 12 -48 0Z" fill="#fffaf0"/>
+    <ellipse cx="30" cy="20" rx="30" ry="9" fill="#b4531f"/>
+    <ellipse cx="30" cy="20" rx="24" ry="6" fill="#d9762f"/>
+  </g>
+  <text x="40" y="52" font-size="26" font-family="Georgia,serif" fill="#7a4a1c" font-style="italic">糖醋里脊</text>
+  <text x="42" y="82" font-size="15" font-family="Georgia,serif" fill="#9a6a38">— 她喜欢的酸甜</text>
+</svg>

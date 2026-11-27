@@ -1,0 +1,86 @@
+# ============================================================================
+# 静态资源强缓存（Netlify _headers）
+# ----------------------------------------------------------------------------
+# 为什么要这份文件：
+#   `netlify deploy --dir=dist --no-build` 不会读取仓库根目录的 netlify.toml，
+#   只有「发布目录里的 _headers 文件」和「站点后台已保存的 headers 配置」会生效。
+#   把规则写进 public/_headers（构建时会被原样复制到 dist/），
+#   才能保证每一次部署都稳定带上强缓存。
+#
+# 缓存策略：
+#   - 图片 / 视频 / 音频 / 音乐：内容不可变 → 一年强缓存 + immutable。
+#     玩家第二次打开时直接命中手机本地缓存，不再重新下载几百 MB。
+#   - 构建产物（带 hash 的 js / css）：文件名一变内容就变 → 同样永久缓存。
+#   - Service Worker / workbox：必须能立刻拿到新版，否则老版本会一直卡住 →
+#     单独关掉长缓存。
+#   - HTML 入口：保持 Netlify 默认的 max-age=0, must-revalidate，保证发版后
+#     玩家立刻拿到新版本。
+# ============================================================================
+
+# ---- 图片：274 张照片（233MB）全部一年强缓存 ----
+# 用 immutable：素材文件内容是不可变的（换图会换文件名），
+# 声明 immutable 后浏览器/中间缓存**绝不再回源校验**，
+# 玩家第二次打开同一张图直接从手机本地读，0 网络请求、真正的秒开。
+/images/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# ---- 视频：视频通话 / 相册视频（357MB 主片）一年强缓存 ----
+# Netlify 支持 Range 请求，播放器可以边下边播，不会因为长缓存而坏掉。
+/video/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# ---- 音频：全部是 AAC-in-MP4 容器（.m4a），明确 MIME + 一年强缓存 ----
+/audio/*.m4a
+  Content-Type: audio/mp4
+  Cache-Control: public, max-age=31536000, immutable
+
+/audio/*.m4a.*
+  Content-Type: audio/mp4
+  Cache-Control: public, max-age=31536000, immutable
+
+/audio/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/music/*.m4a
+  Content-Type: audio/mp4
+  Cache-Control: public, max-age=31536000, immutable
+
+/music/*.wav
+  Content-Type: audio/wav
+  Cache-Control: public, max-age=31536000, immutable
+
+/music/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# ---- 根目录散落的图片 ----
+/*.jpg
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.jpeg
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.png
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.svg
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+
+# ---- 构建产物：文件名带内容 hash，可以永久缓存 ----
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# ---- Service Worker：必须每次都拿到最新的，否则更新永远推不下去 ----
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/registerSW.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/workbox-*.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/manifest.webmanifest
+  Cache-Control: public, max-age=0, must-revalidate

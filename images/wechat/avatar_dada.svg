@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe3ef"/>
+      <stop offset="1" stop-color="#d9c8ff"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b4a6b"/>
+      <stop offset="1" stop-color="#3d3450"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)"/>
+  <!-- sparkles -->
+  <g fill="#fff" opacity=".85">
+    <path d="M28 40l2.6 6.4L37 49l-6.4 2.6L28 58l-2.6-6.4L19 49l6.4-2.6z"/>
+    <path d="M168 34l2.2 5.4 5.8 2.2-5.8 2.2-2.2 5.4-2.2-5.4-5.8-2.2 5.8-2.2z"/>
+    <circle cx="46" cy="132" r="2.4"/>
+    <circle cx="158" cy="120" r="2"/>
+  </g>
+  <!-- hair back -->
+  <path d="M52 104c0-34 21-56 48-56s48 22 48 56v40c0 10-6 16-14 16H66c-8 0-14-6-14-16z" fill="url(#hair)"/>
+  <!-- face -->
+  <ellipse cx="100" cy="106" rx="36" ry="40" fill="#ffe0cf"/>
+  <!-- bangs -->
+  <path d="M64 92c2-30 20-44 36-44s34 14 36 44c-8-10-16-14-25-16-6 8-18 12-32 12-6 0-11 2-15 4z" fill="url(#hair)"/>
+  <!-- side locks -->
+  <path d="M64 92c-6 16-6 38 0 54 4-16 5-36 4-52zM136 92c6 16 6 38 0 54-4-16-5-36-4-52z" fill="url(#hair)"/>
+  <!-- eyes -->
+  <ellipse cx="85" cy="108" rx="5.6" ry="7" fill="#3d3450"/>
+  <ellipse cx="115" cy="108" rx="5.6" ry="7" fill="#3d3450"/>
+  <circle cx="87" cy="105" r="2" fill="#fff"/>
+  <circle cx="117" cy="105" r="2" fill="#fff"/>
+  <!-- blush -->
+  <ellipse cx="74" cy="120" rx="8" ry="4.5" fill="#ff9db6" opacity=".65"/>
+  <ellipse cx="126" cy="120" rx="8" ry="4.5" fill="#ff9db6" opacity=".65"/>
+  <!-- mouth -->
+  <path d="M94 124q6 7 12 0" fill="none" stroke="#c9607a" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- star hairpin -->
+  <path d="M139 76l2.4 5.8 5.8 2.4-5.8 2.4-2.4 5.8-2.4-5.8-5.8-2.4 5.8-2.4z" fill="#ffd45e"/>
+  <!-- collar -->
+  <path d="M76 156q24 20 48 0v20H76z" fill="#fff" opacity=".9"/>
+</svg>

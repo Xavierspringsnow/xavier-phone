@@ -1,0 +1,2882 @@
+{
+  "formatVersion": 1,
+  "id": "xavier-found-phone",
+  "title": "捡到沈星回的手机",
+  "description": "深空猎人搭档的手机落在你手里。锁屏日期是 10 月 16 日，密码似乎和生日有关。翻完他的微信、备忘录、相册和通话记录之后，你打算怎么把手机还回去？本作品为虚构二次创作，人物、号码、聊天与照片说明均为虚构。",
+  "category": "互动手机故事",
+  "cover": "",
+  "updatedAt": 6,
+  "phone": {
+    "owner": "沈星回",
+    "date": "2026-10-16",
+    "passcode": "1016",
+    "wallpaper": "night",
+    "theme": "light",
+    "time": "22:16",
+    "battery": 63,
+    "network": "5G",
+    "notifications": true
+  },
+  "apps": [
+    {
+      "id": "wechat",
+      "name": "微信",
+      "installed": true,
+      "visible": true,
+      "dock": true,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "messages",
+      "name": "信息",
+      "installed": true,
+      "visible": true,
+      "dock": true,
+      "folder": "",
+      "icon": "/images/sms_icon.png"
+    },
+    {
+      "id": "phone",
+      "name": "电话",
+      "installed": true,
+      "visible": true,
+      "dock": true,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "photos",
+      "name": "相册",
+      "installed": true,
+      "visible": true,
+      "dock": true,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "notes",
+      "name": "备忘录",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "contacts",
+      "name": "通讯录",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "calendar",
+      "name": "日历",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "clock",
+      "name": "时钟",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "safari",
+      "name": "浏览器",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "settings",
+      "name": "设置",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "weather",
+      "name": "天气",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "maps",
+      "name": "地图",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "wallet",
+      "name": "钱包",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "music",
+      "name": "音乐",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "recorder",
+      "name": "录音",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "files",
+      "name": "文件",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "camera",
+      "name": "相机",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "calculator",
+      "name": "计算器",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "mail",
+      "name": "邮件",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "reminders",
+      "name": "提醒事项",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "health",
+      "name": "健康",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "find",
+      "name": "查找",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "qq",
+      "name": "QQ",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "redbook",
+      "name": "小红书",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "bilibili",
+      "name": "哔哩哔哩",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "alipay",
+      "name": "支付宝",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "taobao",
+      "name": "淘宝",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "netease",
+      "name": "网易云音乐",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "delivery",
+      "name": "外卖",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "forum",
+      "name": "论坛",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "twitter",
+      "name": "X",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "line",
+      "name": "LINE",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "messenger",
+      "name": "Messenger",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "kakao",
+      "name": "KakaoTalk",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "appstore",
+      "name": "App Store",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    }
+  ],
+  "data": {
+    "wechat": [
+      {
+        "id": "wx-moment-1",
+        "title": "沈星回",
+        "body": "抓娃娃第 37 次失败。机器针对我。",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-12 21:12",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "post",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "朋友圈",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 12,
+        "comments": [
+          "邱诺亚：花店可以代抓。",
+          "陶桃：哈哈哈哈哈哈哈"
+        ]
+      },
+      {
+        "id": "wx-moment-2",
+        "title": "沈星回",
+        "body": "今天有人说和光猎一起出任务。哦。",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-16 17:40",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "post",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "朋友圈",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 3,
+        "comments": [
+          "搭档（你）：……"
+        ]
+      },
+      {
+        "id": "wx-you-1",
+        "title": "搭档（你）",
+        "body": "出任务顺路，给你带了烤肉。放门口了。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-you",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 20:10",
+        "sender": "宝贝",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-you-2",
+        "title": "搭档（你）",
+        "body": "今天可以蹭饭吗…",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-you",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-16 08:14",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-you-3",
+        "title": "搭档（你）",
+        "body": "楼下的猫很想你，我也是。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-you",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-16 08:15",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-you-4",
+        "title": "搭档（你）",
+        "body": "猫是想我喂它，你是想我喂你。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-you",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-16 08:31",
+        "sender": "宝贝",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-you-5",
+        "title": "搭档（你）",
+        "body": "……都一样。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-you",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-16 08:32",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-you-jealous",
+        "title": "搭档（你）",
+        "body": "你就那么喜欢光猎么？那我和光猎你更喜欢哪一个？",
+        "richText": "",
+        "meta": {
+          "tag": "置顶 · 已读未回",
+          "conversationId": "chat-you",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-16 17:42",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": true,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-you-6",
+        "title": "搭档（你）",
+        "body": "别删这条。我数过了，你今天看了他七次。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-you",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-16 17:43",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-you-7",
+        "title": "搭档（你）",
+        "body": "困了。回我一句就行。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-you",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-16 21:47",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-qiu-1",
+        "title": "邱诺亚",
+        "body": "新到的星澜花留了两支，你那位搭档会喜欢。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-15 10:02",
+        "sender": "邱诺亚",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-qiu-2",
+        "title": "邱诺亚",
+        "body": "回溯计划那批货我按老清单备了，别又睡过头。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-15 10:03",
+        "sender": "邱诺亚",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-qiu-3",
+        "title": "邱诺亚",
+        "body": "在睡了。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-15 10:05",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-qiu-4",
+        "title": "邱诺亚",
+        "body": "……这是花店进货，不是任务报告。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-15 10:06",
+        "sender": "邱诺亚",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-qiu-5",
+        "title": "邱诺亚",
+        "body": "花留着，我晚点去拿。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-15 18:22",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-qiu-6",
+        "title": "邱诺亚",
+        "body": "你每次说『晚点』，都是明天。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-15 18:23",
+        "sender": "邱诺亚",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-jiang-1",
+        "title": "蒋楠",
+        "body": "沈星回，上周的流浪体清剿任务报告，今天 24 点前交。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-jiang",
+          "participants": "jiang,owner"
+        },
+        "time": "2026-10-16 07:58",
+        "sender": "蒋楠",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-jiang-2",
+        "title": "蒋楠",
+        "body": "看到了回一声。别又装睡。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-jiang",
+          "participants": "jiang,owner"
+        },
+        "time": "2026-10-16 08:01",
+        "sender": "蒋楠",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-jiang-3",
+        "title": "蒋楠",
+        "body": "在睡了。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-jiang",
+          "participants": "jiang,owner"
+        },
+        "time": "2026-10-16 08:03",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-jiang-4",
+        "title": "蒋楠",
+        "body": "……我看见你三分钟前在朋友圈点赞了。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-jiang",
+          "participants": "jiang,owner"
+        },
+        "time": "2026-10-16 08:04",
+        "sender": "蒋楠",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-tao-1",
+        "title": "陶桃",
+        "body": "沈星回，她今天念叨你八次，你要不要装作不知道？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-tao",
+          "participants": "tao,owner"
+        },
+        "time": "2026-10-16 12:20",
+        "sender": "陶桃",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-tao-2",
+        "title": "陶桃",
+        "body": "九次。我数了。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-tao",
+          "participants": "tao,owner"
+        },
+        "time": "2026-10-16 12:21",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-tao-3",
+        "title": "陶桃",
+        "body": "……你们两个都挺吓人的。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-tao",
+          "participants": "tao,owner"
+        },
+        "time": "2026-10-16 12:22",
+        "sender": "陶桃",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-tao-4",
+        "title": "陶桃",
+        "body": "对了，锁屏还是 1016 吧？生日当密码，真有你的。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-tao",
+          "participants": "tao,owner"
+        },
+        "time": "2026-10-16 12:23",
+        "sender": "陶桃",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-guang-1",
+        "title": "光猎",
+        "body": "今天联合作战辛苦了，替我谢谢搭档。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-guang",
+          "participants": "guang,owner"
+        },
+        "time": "2026-10-16 17:31",
+        "sender": "光猎",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-guang-2",
+        "title": "光猎",
+        "body": "不客气。她不用谢。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-guang",
+          "participants": "guang,owner"
+        },
+        "time": "2026-10-16 17:33",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "wx-guang-3",
+        "title": "光猎",
+        "body": "？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-guang",
+          "participants": "guang,owner"
+        },
+        "time": "2026-10-16 17:34",
+        "sender": "光猎",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      }
+    ],
+    "notes": [
+      {
+        "id": "note-date-a",
+        "title": "100条约会指南手册",
+        "body": "A. 一起吃好吃的\n\n☑ 1. 去吃兔咪火锅（加麻加辣）。\n◯ 2. 去老街吃自助烤肉。\n◯ 3. 去巷口吃生煎包。\n◯ 4. 去超市买一车浓牛奶片。\n◯ 5. 尝试做一次失败的糖醋里脊。\n\nB. 一起出去玩\n\n◯ 6. 去抓娃娃（不用 Evol 作弊版）。\n◯ 7. 去中央公园晒太阳，什么都不做。\n◯ 8. 去游乐园坐一次过山车。\n◯ 9. 去买两杯第二杯半价的奶茶。\n◯ 10. 在深夜的街头散步，走到走不动为止。\n◯ 11. 去天镜盐湖看一场流星雨。\n◯ 12. 租一辆自行车，沿着海边的路一直骑。\n\nC. 一起慢慢生活\n\n◯ 13. 在阳台一起晒太阳，晒到影子移过整块地板。\n◯ 14. 一起做早饭，一人一顿。\n◯ 15. 一起收拾房间，旧照片单独放一箱。\n◯ 16. 一起听歌，一人放一首，谁也不许跳过。\n◯ 17. 一起养一盆放在窗台上的植物。\n◯ 18. 一起把家里那堆书按口味重新排一遍。\n\nD. 一起体验新鲜事\n\n◯ 19. 再打一局《喵喵牌》（这次不让了）。\n◯ 20. 挑一款双人合作的游戏，一起通关一次。\n◯ 21. 挑一个光线好的下午，认真给她拍一次照。\n◯ 22. 去钓鱼，钓不到也无所谓。\n◯ 23. 去露营，帐篷我来搭。\n◯ 24. 借一台望远镜，躺着看一次银河。\n\nE. 留给未来的约定\n\n◯ 25. 去一次真正的海边，待两天。\n◯ 26. 把城里的甜品店一家一家吃过去。\n◯ 27. 拍一组两个人正经的合照。\n◯ 28. 过一个什么都不安排的日子，睡到自然醒。\n◯ 29. 做一本相册，扉页写上日期。\n◯ 30. 把一百件小事，一条一条划掉。\n◯ ……",
+        "richText": "",
+        "meta": {
+          "displayTime": "10月16日"
+        },
+        "time": "2026-10-16 21:01",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "note",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "带搭档做的 100 件小事",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "note-date-e",
+        "title": "【锁】关于『搭档』的观察记录",
+        "body": "10月16日\n\n1. 吃饭的时候发现她其实很喜欢吃甜的，比如果汁和糖醋里脊。不过她好像怕胖，每次都只吃一点点。下次要哄她多吃几口。\n\n2. 玩喵喵牌的时候，她总是趁我不注意偷偷换牌。其实我早就发现了，只是故意装作没看见，让她赢。她赢了之后笑起来的样子，比什么都好看。\n\n3. 看电影的时候，明明怕鬼，还要躲在我怀里偷偷睁眼看。\n\n4. 备注：她今天和别人说了 11 次话，跟我只说了 9 次。明天得想办法让她只看着我。",
+        "richText": "",
+        "meta": {
+          "displayTime": "10月16日"
+        },
+        "time": "2026-10-16 21:05",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "note",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "1016",
+        "folder": "随笔 / 日记",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "note-recipe-wings",
+        "title": "可乐鸡翅（改良版）",
+        "body": "上次那锅糖色炒得不错，这次只改收汁的时间。\n\n材料\n鸡翅中 8 只 · 可乐 1 罐\n生抽 2 勺 · 老抽 半勺\n姜 3 片 · 料酒 1 勺\n\n做法\n1. 鸡翅两面各划两刀，冷水下锅焯水，撇掉浮沫捞出沥干。\n2. 平底锅不放油，鸡翅皮朝下小火煎到两面金黄。\n3. 倒进可乐，没过鸡翅刚好。再加生抽、老抽、姜片、料酒。\n4. 大火烧开转中小火，盖盖子焖 12 分钟。\n5. 开盖大火收汁，多留两分钟让味道沉进去，别收太干。\n6. 出锅前尝一口咸淡——她口味淡，汁多半要再兑半勺水。\n\n备注\n· 收汁那两分钟一步都不能离开，上次差点烧糊。\n· 空气炸锅那次差点把厨房点着，别再试了。\n· 留几卖相最好的先给她。",
+        "richText": "",
+        "meta": {
+          "displayTime": "10月16日"
+        },
+        "time": "2026-10-16 21:08",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "note",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "食谱 / 投喂指南",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "note-recipe-sweet-sour",
+        "title": "糖醋里脊（进阶）",
+        "body": "进阶版：在基础版上把糖醋汁调得更亮、更挂得住肉。\n\n材料\n里脊肉 300g · 淀粉 适量 · 鸡蛋 1 个\n番茄酱 3 勺 · 白糖 2 勺 · 香醋 2 勺 · 清水 半碗\n\n做法\n1. 里脊切成长条，加盐和料酒抓匀，腌 15 分钟。\n2. 蛋液抓匀，肉条挂糊后再滚一层干淀粉。\n3. 六成油温下锅炸到微黄捞出；油温升高再复炸 20 秒，外壳才脆。\n4. 另起锅：番茄酱、糖、醋、清水调成汁，小火熬到起泡、颜色发亮。\n5. 倒入肉条快速翻匀，让每一根都裹上汁。\n6. 装盘后撒一点白芝麻。\n\n失败记录\n· 第一次炸的时候油溅到手背。现在知道要盖锅盖了。\n· 糖和醋 1:1、番茄酱 3 勺，这个比例上次试过是对的。\n· 她说太酸。加了半勺糖。这次她吃光了。",
+        "richText": "",
+        "meta": {
+          "displayTime": "10月16日"
+        },
+        "time": "2026-10-16 21:09",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "note",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "食谱 / 投喂指南",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "note-date-d",
+        "title": "和搭档的待办清单",
+        "body": "☑ 1. 把冰箱里那盒她喜欢的牛奶片买回来。\n☑ 2. 洗好阳台的躺椅，晒太阳用。\n☑ 3. 修好书房的台灯（她说太暗）。\n◯ 4. 去抓娃娃（不用 Evol 作弊版）。\n◯ 5. 排队买第二杯半价的奶茶。\n◯ 6. 一起把《喵喵牌》的赛制学会。\n◯ 7. 找一天什么都不安排，睡到自然醒。\n◯ 8. 把旧照片洗出来，装进相册。\n◯ 9. 陪她挑一盆窗台植物。\n◯ 10. 去看一次真正的海边。\n◯ 11. 拍一组两个人正经的合照。\n◯ 12. 把这一百件小事，一条一条划掉。",
+        "richText": "",
+        "meta": {
+          "displayTime": "10月16日",
+          "checklist": "1",
+          "count": "已完成 3 / 共 12 项"
+        },
+        "time": "2026-10-16 21:04",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "note",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "带搭档做的 100 件小事",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      }
+    ],
+    "photos": [
+      {
+        "id": "photo-polaroid",
+        "title": "拍立得｜星港的黄昏",
+        "body": "相纸还没干。背面只写了一行：『今天的天很好看。』没写是和谁一起。",
+        "richText": "",
+        "meta": {
+          "地点": "星港 · 巡航甲板",
+          "相纸": "第 12 张"
+        },
+        "time": "2026-10-13 18:26",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "image",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "拍立得",
+        "favorite": true,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "photo-wanderer",
+        "title": "流浪体 · 编号 W-17",
+        "body": "任务留档。拍得有点糊，因为它动得比快门快。备注：她在我左边 2 米，安全。",
+        "richText": "",
+        "meta": {
+          "编号": "W-17",
+          "状态": "已归档"
+        },
+        "time": "2026-10-15 16:04",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "image",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "任务留档",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "photo-back",
+        "title": "没标注的背影",
+        "body": "偷拍的。她走在前面试探走廊，马尾一晃一晃。快门没声音，她还是回头了，说：『沈星回，你是不是在拍我。』\n……没承认。也没删。",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-14 20:33",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "image",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "私人",
+        "favorite": true,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "photo-claw-fail",
+        "title": "抓娃娃失败记录 · 第 37 次",
+        "body": "爪子抬起来 0.5 秒就松了。她说要拍下来做证据，我说不用。\n相册里还是存了 37 张。",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-12 21:09",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "image",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "私人",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "photo-cat",
+        "title": "楼下的猫",
+        "body": "它今天又蹲在单元门口。她说很像我，因为都很会等。我不觉得这算夸奖。",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-10 19:55",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "image",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "日常",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "photo-meat",
+        "title": "烤羊排",
+        "body": "两份。拍完就吃，没等她。她到的时候还是热的，因为我算好了时间。",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-15 20:02",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "image",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "日常",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      }
+    ],
+    "phone": [
+      {
+        "id": "call-unknown-missed",
+        "title": "【未知号码】",
+        "body": "未接来电 · 22:03 · 响铃 3 声",
+        "richText": "",
+        "meta": {
+          "phone": "未知号码",
+          "number": "未知号码",
+          "状态": "未接"
+        },
+        "time": "2026-10-16 22:03",
+        "sender": "【未知号码】",
+        "avatar": "",
+        "kind": "call",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "call-missed",
+        "title": "搭档（你）",
+        "body": "未接来电 · 21:58 · 响铃 4 声",
+        "richText": "",
+        "meta": {
+          "phone": "170 0000 0001",
+          "状态": "未接"
+        },
+        "time": "2026-10-16 21:58",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "call",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": true,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "call-jiang",
+        "title": "蒋楠",
+        "body": "已接 · 08:02 · 通话 00:41",
+        "richText": "",
+        "meta": {
+          "phone": "170 0000 0003"
+        },
+        "time": "2026-10-16 08:02",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "call",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "call-qiu",
+        "title": "邱诺亚",
+        "body": "未接 · 19:20",
+        "richText": "",
+        "meta": {
+          "phone": "170 0000 0002"
+        },
+        "time": "2026-10-15 19:20",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "call",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "voicemail-xavier",
+        "title": "语音信箱 · 搭档（你）",
+        "body": "「沈星回，手机落训练场了。我先用一下，别急。……你怎么连锁屏都是生日。」",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-16 22:01",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "audio",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "语音信箱",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      }
+    ],
+    "calendar": [
+      {
+        "id": "cal-report",
+        "title": "任务报告截止",
+        "body": "24:00 前 · 蒋楠第 3 次提醒 · 状态：未交",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-16 00:00",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "event",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "日程",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "cal-birthday",
+        "title": "10 / 16",
+        "body": "又老了一岁（对外 23）。她说要做番茄蛋挞。已劝阻，无效。",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-16 09:00",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "event",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "日程",
+        "favorite": true,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "cal-hotpot",
+        "title": "晚上 · 火锅",
+        "body": "红锅，加麻加辣。别告诉蒋楠报告还没写。",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-16 19:30",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "event",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "日程",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "cal-backtrack",
+        "title": "回溯计划 · 花店碰头",
+        "body": "和邱诺亚对进货清单。顺路买两支星澜花。",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-17 15:30",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "event",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "日程",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      }
+    ],
+    "clock": [
+      {
+        "id": "clock-alarm",
+        "title": "07:00 闹钟",
+        "body": "标签：交任务报告（连续忽略 6 天）",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-16 07:00",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "event",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "闹钟",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      }
+    ],
+    "messages": [
+      {
+        "id": "sms-unknown-vinegar",
+        "title": "【未知号码】",
+        "body": "怎么挂了。家里没醋了，回来的时候记得带点醋。",
+        "richText": "",
+        "meta": {},
+        "time": "2026-10-16 22:17",
+        "sender": "【未知号码】",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-baby-1",
+        "title": "宝贝",
+        "body": "今晚想吃什么？",
+        "richText": "",
+        "meta": {
+          "displayTime": "昨天 20:40",
+          "smsOrder": "101",
+          "conversationId": "sms-baby",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 20:40",
+        "sender": "宝贝",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-baby-2",
+        "title": "宝贝",
+        "body": "肉。火锅也可以。",
+        "richText": "",
+        "meta": {
+          "displayTime": "昨天 20:41",
+          "smsOrder": "102",
+          "conversationId": "sms-baby",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 20:41",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-baby-3",
+        "title": "宝贝",
+        "body": "你昨天不是才吃过火锅？",
+        "richText": "",
+        "meta": {
+          "displayTime": "昨天 20:42",
+          "smsOrder": "103",
+          "conversationId": "sms-baby",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 20:42",
+        "sender": "宝贝",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-baby-4",
+        "title": "宝贝",
+        "body": "昨天是昨天。今天的红锅还没吃。",
+        "richText": "",
+        "meta": {
+          "displayTime": "昨天 20:43",
+          "smsOrder": "104",
+          "conversationId": "sms-baby",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 20:43",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-baby-5",
+        "title": "宝贝",
+        "body": "你是不是只记得吃？",
+        "richText": "",
+        "meta": {
+          "displayTime": "昨天 20:45",
+          "smsOrder": "105",
+          "conversationId": "sms-baby",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 20:45",
+        "sender": "宝贝",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-baby-6",
+        "title": "宝贝",
+        "body": "也记得你。这个答案合格吗？",
+        "richText": "",
+        "meta": {
+          "displayTime": "昨天 20:46",
+          "smsOrder": "106",
+          "conversationId": "sms-baby",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 20:46",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-baby-7",
+        "title": "宝贝",
+        "body": "我到楼下了，人有点多。",
+        "richText": "",
+        "meta": {
+          "displayTime": "昨天 21:50",
+          "smsOrder": "107",
+          "conversationId": "sms-baby",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 21:50",
+        "sender": "宝贝",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-baby-8",
+        "title": "宝贝",
+        "body": "别急，我在出口这边。看见我了吗？",
+        "richText": "",
+        "meta": {
+          "displayTime": "昨天 21:52",
+          "smsOrder": "108",
+          "conversationId": "sms-baby",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 21:52",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-baby-9",
+        "title": "宝贝",
+        "body": "差点走散。",
+        "richText": "",
+        "meta": {
+          "displayTime": "昨天 21:55",
+          "smsOrder": "109",
+          "conversationId": "sms-baby",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 21:55",
+        "sender": "宝贝",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-hand",
+        "title": "宝贝",
+        "body": "担心走散，就牵住我的手吧。",
+        "richText": "",
+        "meta": {
+          "displayTime": "昨天 21:59",
+          "smsOrder": "110",
+          "conversationId": "sms-baby",
+          "participants": "you,owner"
+        },
+        "time": "2026-10-15 21:59",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": true,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-qiu-1",
+        "title": "邱诺亚",
+        "body": "店里今天到了新一批白色洋桔梗。",
+        "richText": "",
+        "meta": {
+          "displayTime": "今天 13:58",
+          "smsOrder": "120",
+          "conversationId": "sms-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-16 13:58",
+        "sender": "邱诺亚",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-qiu-2",
+        "title": "邱诺亚",
+        "body": "帮我留一束。",
+        "richText": "",
+        "meta": {
+          "displayTime": "今天 14:02",
+          "smsOrder": "121",
+          "conversationId": "sms-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-16 14:02",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-qiu-3",
+        "title": "邱诺亚",
+        "body": "还是老样子？",
+        "richText": "",
+        "meta": {
+          "displayTime": "今天 14:03",
+          "smsOrder": "122",
+          "conversationId": "sms-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-16 14:03",
+        "sender": "邱诺亚",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-qiu-4",
+        "title": "邱诺亚",
+        "body": "嗯，白色的。",
+        "richText": "",
+        "meta": {
+          "displayTime": "今天 14:04",
+          "smsOrder": "123",
+          "conversationId": "sms-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-16 14:04",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-qiu-5",
+        "title": "邱诺亚",
+        "body": "行。你什么时候过来拿？",
+        "richText": "",
+        "meta": {
+          "displayTime": "今天 14:05",
+          "smsOrder": "124",
+          "conversationId": "sms-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-16 14:05",
+        "sender": "邱诺亚",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-qiu-6",
+        "title": "邱诺亚",
+        "body": "晚点。",
+        "richText": "",
+        "meta": {
+          "displayTime": "今天 14:07",
+          "smsOrder": "125",
+          "conversationId": "sms-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-16 14:07",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": true,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "sms-qiu-7",
+        "title": "邱诺亚",
+        "body": "别又忘了。上次那束差点被我拿来装饰店门口了。",
+        "richText": "",
+        "meta": {
+          "displayTime": "今天 14:08",
+          "smsOrder": "126",
+          "conversationId": "sms-qiu",
+          "participants": "qiu,owner"
+        },
+        "time": "2026-10-16 14:08",
+        "sender": "邱诺亚",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      }
+    ],
+    "contacts": [
+      {
+        "id": "you-card",
+        "title": "宝贝",
+        "body": "",
+        "richText": "",
+        "meta": {
+          "phone": "170 0000 0001"
+        },
+        "time": "2026-10-16 22:16",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "qiu-card",
+        "title": "邱诺亚",
+        "body": "",
+        "richText": "",
+        "meta": {
+          "phone": "170 0000 0002"
+        },
+        "time": "2026-10-16 22:16",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "jiang-card",
+        "title": "蒋楠",
+        "body": "",
+        "richText": "",
+        "meta": {
+          "phone": "170 0000 0003"
+        },
+        "time": "2026-10-16 22:16",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      },
+      {
+        "id": "tao-card",
+        "title": "陶桃",
+        "body": "",
+        "richText": "",
+        "meta": {
+          "phone": "170 0000 0004"
+        },
+        "time": "2026-10-16 22:16",
+        "sender": "沈星回",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": []
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "boot",
+      "label": "捡到手机",
+      "type": "start",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "unlock-1016",
+      "label": "密码 1016 · 解锁",
+      "type": "event",
+      "event": "password",
+      "target": "1016",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "clue",
+          "key": "passcode-1016",
+          "value": true
+        }
+      ],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "incoming-unknown",
+      "label": "点开【电话】App · 先停在最近通话",
+      "type": "event",
+      "event": "openApp",
+      "target": "phone",
+      "conditions": [
+        {
+          "key": "unknownCallDone",
+          "op": "eq",
+          "value": false
+        },
+        {
+          "key": "callPending",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "variable",
+          "key": "callPending",
+          "value": true
+        }
+      ],
+      "next": [
+        "call-delay"
+      ],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 3000,
+      "id": "call-delay",
+      "label": "打开【电话】App 3 秒后 · 【未知号码】来电（等待接听）",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [
+        {
+          "key": "callPending",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "call",
+          "key": "call-unknown",
+          "value": "【未知号码】"
+        },
+        {
+          "type": "variable",
+          "key": "unknownCallDone",
+          "value": true
+        },
+        {
+          "type": "variable",
+          "key": "callPending",
+          "value": false
+        },
+        {
+          "type": "variable",
+          "key": "callActive",
+          "value": false
+        },
+        {
+          "type": "variable",
+          "key": "callReturnHome",
+          "value": false
+        }
+      ],
+      "next": [],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "call-answered",
+      "label": "玩家接听 · 逐句显示台词",
+      "type": "event",
+      "event": "callAnswered",
+      "target": "call-unknown",
+      "conditions": [
+        {
+          "key": "callActive",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "answer",
+          "key": "",
+          "value": ""
+        },
+        {
+          "type": "variable",
+          "key": "callActive",
+          "value": true
+        },
+        {
+          "type": "variable",
+          "key": "callReturnHome",
+          "value": false
+        }
+      ],
+      "next": [
+        "call-line-1"
+      ],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 2000,
+      "id": "call-line-1",
+      "label": "2000 ms 台词",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [
+        {
+          "key": "callActive",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "callLine",
+          "key": "",
+          "value": "喂……搭档。"
+        }
+      ],
+      "next": [
+        "call-line-2"
+      ],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 3000,
+      "id": "call-line-2",
+      "label": "3000 ms 台词",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [
+        {
+          "key": "callActive",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "callLine",
+          "key": "",
+          "value": "怎么还没回来。"
+        }
+      ],
+      "next": [
+        "call-line-3"
+      ],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 3000,
+      "id": "call-line-3",
+      "label": "3000 ms 台词",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [
+        {
+          "key": "callActive",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "callLine",
+          "key": "",
+          "value": "我的手机……要看这么久吗。"
+        }
+      ],
+      "next": [
+        "call-line-4"
+      ],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 4000,
+      "id": "call-line-4",
+      "label": "4000 ms 台词",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [
+        {
+          "key": "callActive",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "callLine",
+          "key": "",
+          "value": "怎么刚才好像听到你那边有别人的声音？"
+        }
+      ],
+      "next": [
+        "call-auto-hangup"
+      ],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 3000,
+      "id": "call-auto-hangup",
+      "label": "听完后 3 秒 · 他主动挂断",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [
+        {
+          "key": "callActive",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "hangup",
+          "key": "",
+          "value": ""
+        },
+        {
+          "type": "variable",
+          "key": "callActive",
+          "value": false
+        },
+        {
+          "type": "variable",
+          "key": "callReturnHome",
+          "value": true
+        }
+      ],
+      "next": [
+        "send-vinegar-sms"
+      ],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "hangup-by-player",
+      "label": "玩家挂断 · 退回桌面",
+      "type": "event",
+      "event": "callEnded",
+      "target": "call-unknown",
+      "conditions": [
+        {
+          "key": "callActive",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "hangup",
+          "key": "",
+          "value": ""
+        },
+        {
+          "type": "variable",
+          "key": "callActive",
+          "value": false
+        },
+        {
+          "type": "variable",
+          "key": "callReturnHome",
+          "value": true
+        }
+      ],
+      "next": [
+        "send-vinegar-sms"
+      ],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "decline-by-player",
+      "label": "玩家在响铃阶段拒接 · 退回桌面",
+      "type": "event",
+      "event": "callDeclined",
+      "target": "call-unknown",
+      "conditions": [
+        {
+          "key": "unknownCallDone",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "key": "callActive",
+          "op": "eq",
+          "value": false
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "hangup",
+          "key": "",
+          "value": ""
+        },
+        {
+          "type": "variable",
+          "key": "callReturnHome",
+          "value": true
+        }
+      ],
+      "next": [
+        "send-vinegar-sms"
+      ],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "send-vinegar-sms",
+      "label": "通话结束 · 【未知号码】发来短信",
+      "type": "event",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "sms-unknown-vinegar",
+          "value": true
+        }
+      ],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "b-gate",
+      "label": "翻完相册与备忘录 · 手机亮了一下",
+      "type": "event",
+      "event": "read",
+      "target": "",
+      "conditions": [
+        {
+          "key": "read:note-date-a",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "key": "read:note-date-d",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "key": "read:photo-polaroid",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "key": "read:photo-wanderer",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "key": "read:photo-back",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "key": "read:photo-claw-fail",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "clue",
+          "key": "gentle-distance",
+          "value": true
+        }
+      ],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "c-gate",
+      "label": "读到吃醋的证据 · 手滑发出一条消息",
+      "type": "event",
+      "event": "read",
+      "target": "",
+      "conditions": [
+        {
+          "key": "read:wx-you-jealous",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "key": "read:note-date-d",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "message",
+          "key": "wechat",
+          "value": "（你替他发给『搭档（你）』）今晚和光猎吃饭，不用等我。"
+        },
+        {
+          "type": "clue",
+          "key": "jealousy-test",
+          "value": true
+        }
+      ],
+      "next": [
+        "pause-c"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 3000,
+      "id": "pause-c",
+      "label": "等待他的反应",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "notification",
+          "key": "",
+          "value": "【微信】沈星回：光猎？哪家店，我也去。"
+        }
+      ],
+      "next": [
+        "return-home-c"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "return-home-c",
+      "label": "仍在桌面 · 吃醋彩蛋",
+      "type": "event",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "notification",
+          "key": "",
+          "value": "【微信】沈星回：别牵他的手，牵我的。"
+        }
+      ],
+      "next": [],
+      "once": false,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "read-jealous",
+      "label": "读到那条吃醋的消息",
+      "type": "event",
+      "event": "read",
+      "target": "wx-you-jealous",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "photo-back",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "【相册】沈星回：一张没有标注的照片解锁了。"
+        },
+        {
+          "type": "clue",
+          "key": "jealousy",
+          "value": true
+        }
+      ],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "read-qiu",
+      "label": "邱诺亚的进货清单",
+      "type": "event",
+      "event": "read",
+      "target": "wx-qiu-2",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "message",
+          "key": "wechat",
+          "value": "晚上吃火锅。（你替他回的）"
+        }
+      ],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "read-claw",
+      "label": "抓娃娃攻略",
+      "type": "event",
+      "event": "read",
+      "target": "note-date-d",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "photo-claw-fail",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "【相册】沈星回：37 张抓娃娃失败记录解锁了。"
+        }
+      ],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "read-locked",
+      "label": "解锁私人观察记录",
+      "type": "event",
+      "event": "read",
+      "target": "note-date-e",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "clue",
+          "key": "possessive",
+          "value": true
+        }
+      ],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "read-sms",
+      "label": "牵手那条短信",
+      "type": "event",
+      "event": "read",
+      "target": "sms-hand",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "clue",
+          "key": "hand",
+          "value": true
+        }
+      ],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "late-night",
+      "label": "23:00 · 他大概发现手机不见了",
+      "type": "event",
+      "event": "time",
+      "target": "23:00",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "offer-reply",
+      "label": "读到蒋楠的催稿 · 顺手替他回了一句",
+      "type": "event",
+      "event": "read",
+      "target": "wx-jiang-2",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "message",
+          "key": "wechat",
+          "value": "马上交。（你替他按下发送）"
+        },
+        {
+          "type": "variable",
+          "key": "replyTone",
+          "value": "diligent"
+        }
+      ],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "qa_sandbox_probe",
+      "label": "（仅自动测试）沙盒无结局校验钩子",
+      "type": "event",
+      "event": "__qa_sandbox_probe__",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "ending",
+          "key": "",
+          "value": "沙盒模式·无结局"
+        }
+      ],
+      "next": [],
+      "once": false,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "variables": {
+    "replyTone": "none",
+    "callActive": false,
+    "callPending": false,
+    "unknownCallDone": false,
+    "callReturnHome": false
+  },
+  "mode": "mixed"
+}
